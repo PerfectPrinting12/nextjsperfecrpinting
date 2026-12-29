@@ -1,0 +1,37 @@
+# Perfect Printing Solution - Apache / LiteSpeed cPanel Static Hosting Config
+Options -Indexes -MultiViews
+DirectorySlash Off
+RewriteEngine On
+
+# Force HTTPS and www (only on main production domain, allow demo/staging subdomains)
+RewriteCond %{HTTPS} !=on [OR]
+RewriteCond %{HTTP_HOST} ^perfectprintingsolution\.com$ [NC]
+RewriteRule ^(.*)$ https://www.perfectprintingsolution.com/$1 [R=301,L]
+
+# Historical SEO 301 Redirects
+RewriteRule ^index\.html$ / [R=301,L]
+RewriteRule ^explore/?$ /products [R=301,L]
+RewriteRule ^checkout/?$ /bulk-order [R=301,L]
+RewriteRule ^logo\.png$ /assets/images/logo/logo.webp [R=301,L]
+RewriteRule ^product/brouchers-pamphlets/?$ /product/brochures-pamphlets [R=301,L]
+RewriteRule ^product/business-cards/?$ /product/premium-visiting-cards [R=301,L]
+RewriteRule ^product/courier-Bags-Flyers/?$ /product/courier-bags-flyers [R=301,L]
+RewriteRule ^category/packaging-accessories/?$ /category/boxes-bags [R=301,L]
+RewriteRule ^product-details/?$ /products [R=301,L]
+RewriteRule ^blog-details/?$ /blog [R=301,L]
+
+# Serve extensionless Next.js exported HTML pages (even when a folder like contact/ also exists for RSC files)
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{DOCUMENT_ROOT}/$1.html -f
+RewriteRule ^(.+?)/?$ /$1.html [L]
+
+# Custom 404 Page
+ErrorDocument 404 /404.html
+
+# Security Headers
+<IfModule mod_headers.c>
+    Header always set X-Frame-Options "SAMEORIGIN"
+    Header always set X-Content-Type-Options "nosniff"
+    Header always set Referrer-Policy "strict-origin-when-cross-origin"
+    Header always set Permissions-Policy "camera=(), microphone=(), geolocation=()"
+</IfModule>

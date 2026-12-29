@@ -1,0 +1,254 @@
+[
+  {
+    "name": "Airblue",
+    "category": "Aviation",
+    "logo": "assets/images/clients/air-blue-logo.png",
+    "remote_logo": "https://wqgsrkoqxjvahqcvitzw.supabase.co/storage/v1/object/public/cms-assets/clients/air-blue-logo.png"
+  },
+  {
+    "name": "Alkhidmat Foundation",
+    "category": "NGO",
+    "logo": "assets/images/clients/alkhidmat-logo.png",
+    "remote_logo": "https://wqgsrkoqxjvahqcvitzw.supabase.co/storage/v1/object/public/cms-assets/clients/alkhidmat-logo.png"
+  },
+  {
+    "name": "Asim Jofa",
+    "category": "Fashion",
+    "logo": "assets/images/clients/asim-jofa-logo.png",
+    "remote_logo": "https://wqgsrkoqxjvahqcvitzw.supabase.co/storage/v1/object/public/cms-assets/clients/asim-jofa-logo.png"
+  },
+  {
+    "name": "Askari Bank",
+    "category": "Banking",
+    "logo": "assets/images/clients/askari-bank-logo.png",
+    "remote_logo": "https://wqgsrkoqxjvahqcvitzw.supabase.co/storage/v1/object/public/cms-assets/clients/askari-bank-logo.png"
+  },
+  {
+    "name": "Bahria Town",
+    "category": "Real Estate",
+    "logo": "assets/images/clients/bahria-logo.png",
+    "remote_logo": "https://wqgsrkoqxjvahqcvitzw.supabase.co/storage/v1/object/public/cms-assets/clients/bahria-logo.png"
+  },
+  {
+    "name": "Baskin Robbins",
+    "category": "Food & Beverage",
+    "logo": "assets/images/clients/baskin-robbins-logo.png",
+    "remote_logo": "https://wqgsrkoqxjvahqcvitzw.supabase.co/storage/v1/object/public/cms-assets/clients/baskin-robbins-logo.png"
+  },
+  {
+    "name": "Beaconhouse",
+    "category": "Education",
+    "logo": "assets/images/clients/beaconhouse-logo.png",
+    "remote_logo": "https://wqgsrkoqxjvahqcvitzw.supabase.co/storage/v1/object/public/cms-assets/clients/beaconhouse-logo.png"
+  },
+  {
+    "name": "Bykea",
+    "category": "Technology",
+    "logo": "assets/images/clients/bykea-logo.png",
+    "remote_logo": "https://wqgsrkoqxjvahqcvitzw.supabase.co/storage/v1/object/public/cms-assets/clients/bykea-logo.png"
+  },
+  {
+    "name": "Dar-e-Arqam",
+    "category": "Education",
+    "logo": "assets/images/clients/dar-e-arqam-logo.png",
+    "remote_logo": "https://wqgsrkoqxjvahqcvitzw.supabase.co/storage/v1/object/public/cms-assets/clients/dar-e-arqam-logo.png"
+  },
+  {
+    "name": "Dawlance",
+    "category": "Electronics",
+    "logo": "assets/images/clients/dawlance-logo.png",
+    "remote_logo": "https://wqgsrkoqxjvahqcvitzw.supabase.co/storage/v1/object/public/cms-assets/clients/dawlance-logo.png"
+  },
+  {
+    "name": "Dow University (DUHS)",
+    "category": "Education",
+    "logo": "assets/images/clients/duhs-logo.png",
+    "remote_logo": "https://wqgsrkoqxjvahqcvitzw.supabase.co/storage/v1/object/public/cms-assets/clients/duhs-logo.png"
+  },
+  {
+    "name": "Easypaisa",
+    "category": "Fintech",
+    "logo": "assets/images/clients/easypaisa-logo.png",
+    "remote_logo": "https://wqgsrkoqxjvahqcvitzw.supabase.co/storage/v1/object/public/cms-assets/clients/easypaisa-logo.png"
+  },
+  {
+    "name": "EFU Life",
+    "category": "Insurance",
+    "logo": "assets/images/clients/efu-logo.png",
+    "remote_logo": "https://wqgsrkoqxjvahqcvitzw.supabase.co/storage/v1/object/public/cms-assets/clients/efu-logo.png"
+  },
+  {
+    "name": "Engro",
+    "category": "Corporate",
+    "logo": "assets/images/clients/engro-logo.png",
+    "remote_logo": "https://wqgsrkoqxjvahqcvitzw.supabase.co/storage/v1/object/public/cms-assets/clients/engro-logo.png"
+  },
+  {
+    "name": "FAST University",
+    "category": "Education",
+    "logo": "assets/images/clients/fast-university-logo.png",
+    "remote_logo": "https://wqgsrkoqxjvahqcvitzw.supabase.co/storage/v1/object/public/cms-assets/clients/fast-university-logo.png"
+  },
+  {
+    "name": "Fly Jinnah",
+    "category": "Aviation",
+    "logo": "assets/images/clients/fly-jinnah-logo.png",
+    "remote_logo": "https://wqgsrkoqxjvahqcvitzw.supabase.co/storage/v1/object/public/cms-assets/clients/fly-jinnah-logo.png"
+  },
+  {
+    "name": "Gree",
+    "category": "Electronics",
+    "logo": "assets/images/clients/gree-logo.png",
+    "remote_logo": "https://wqgsrkoqxjvahqcvitzw.supabase.co/storage/v1/object/public/cms-assets/clients/gree-logo.png"
+  },
+  {
+    "name": "Habib University",
+    "category": "Education",
+    "logo": "assets/images/clients/habib-university-logo.png",
+    "remote_logo": "https://wqgsrkoqxjvahqcvitzw.supabase.co/storage/v1/object/public/cms-assets/clients/habib-university-logo.png"
+  },
+  {
+    "name": "Haier",
+    "category": "Electronics",
+    "logo": "assets/images/clients/haier-logo.png",
+    "remote_logo": "https://wqgsrkoqxjvahqcvitzw.supabase.co/storage/v1/object/public/cms-assets/clients/haier-logo.png"
+  },
+  {
+    "name": "Hamdard University",
+    "category": "Education",
+    "logo": "assets/images/clients/hamdard-university-logo.png",
+    "remote_logo": "https://wqgsrkoqxjvahqcvitzw.supabase.co/storage/v1/object/public/cms-assets/clients/hamdard-university-logo.png"
+  },
+  {
+    "name": "HBL",
+    "category": "Banking",
+    "logo": "assets/images/clients/hbl-logo.png",
+    "remote_logo": "https://wqgsrkoqxjvahqcvitzw.supabase.co/storage/v1/object/public/cms-assets/clients/hbl-logo.png"
+  },
+  {
+    "name": "ibex",
+    "category": "BPO",
+    "logo": "assets/images/clients/ibex-logo.png",
+    "remote_logo": "https://wqgsrkoqxjvahqcvitzw.supabase.co/storage/v1/object/public/cms-assets/clients/ibex-logo.png"
+  },
+  {
+    "name": "Foodpanda",
+    "category": "Food & Delivery",
+    "logo": "assets/images/clients/foodpanda-logo.jpeg",
+    "remote_logo": "https://wqgsrkoqxjvahqcvitzw.supabase.co/storage/v1/object/public/cms-assets/clients/foodpanda-logo.jpeg"
+  },
+  {
+    "name": "Jazz",
+    "category": "Telecom",
+    "logo": "assets/images/clients/jazz-logo.jpeg",
+    "remote_logo": "https://wqgsrkoqxjvahqcvitzw.supabase.co/storage/v1/object/public/cms-assets/clients/jazz-logo.jpeg"
+  },
+  {
+    "name": "PTCL",
+    "category": "Telecom",
+    "logo": "assets/images/clients/ptcl-logo.jpeg",
+    "remote_logo": "https://wqgsrkoqxjvahqcvitzw.supabase.co/storage/v1/object/public/cms-assets/clients/ptcl-logo.jpeg"
+  },
+  {
+    "name": "Pakistan State Oil (PSO)",
+    "category": "Energy",
+    "logo": "assets/images/clients/pso-logo.jpeg",
+    "remote_logo": "https://wqgsrkoqxjvahqcvitzw.supabase.co/storage/v1/object/public/cms-assets/clients/pso-logo.jpeg"
+  },
+  {
+    "name": "Meezan Bank",
+    "category": "Banking",
+    "logo": "assets/images/clients/meezan-bank-logo.png",
+    "remote_logo": "https://wqgsrkoqxjvahqcvitzw.supabase.co/storage/v1/object/public/cms-assets/clients/meezan-bank-logo.png"
+  },
+  {
+    "name": "JDC Foundation",
+    "category": "NGO",
+    "logo": "assets/images/clients/jdc.png",
+    "remote_logo": "https://wqgsrkoqxjvahqcvitzw.supabase.co/storage/v1/object/public/cms-assets/client-logos/jdc.png"
+  },
+  {
+    "name": "Jubilee Life Insurance",
+    "category": "Insurance",
+    "logo": "assets/images/clients/jubilee.png",
+    "remote_logo": "https://wqgsrkoqxjvahqcvitzw.supabase.co/storage/v1/object/public/cms-assets/client-logos/jubilee.png"
+  },
+  {
+    "name": "Lucky Cement",
+    "category": "Construction",
+    "logo": "assets/images/clients/lucky-cement.png",
+    "remote_logo": "https://wqgsrkoqxjvahqcvitzw.supabase.co/storage/v1/object/public/cms-assets/client-logos/lucky-cement.png"
+  },
+  {
+    "name": "Maria.B",
+    "category": "Fashion",
+    "logo": "assets/images/clients/maria-b.png",
+    "remote_logo": "https://wqgsrkoqxjvahqcvitzw.supabase.co/storage/v1/object/public/cms-assets/client-logos/maria-b.png"
+  },
+  {
+    "name": "National Foods",
+    "category": "FMCG",
+    "logo": "assets/images/clients/national-foods.png",
+    "remote_logo": "https://wqgsrkoqxjvahqcvitzw.supabase.co/storage/v1/object/public/cms-assets/client-logos/national-foods.png"
+  },
+  {
+    "name": "Preston University",
+    "category": "Education",
+    "logo": "assets/images/clients/preston.png",
+    "remote_logo": "https://wqgsrkoqxjvahqcvitzw.supabase.co/storage/v1/object/public/cms-assets/client-logos/preston.png"
+  },
+  {
+    "name": "Qarshi",
+    "category": "FMCG",
+    "logo": "assets/images/clients/qarshi.png",
+    "remote_logo": "https://wqgsrkoqxjvahqcvitzw.supabase.co/storage/v1/object/public/cms-assets/client-logos/qarshi.png"
+  },
+  {
+    "name": "Sana Safinaz",
+    "category": "Fashion",
+    "logo": "assets/images/clients/sana-safinaz.png",
+    "remote_logo": "https://wqgsrkoqxjvahqcvitzw.supabase.co/storage/v1/object/public/cms-assets/client-logos/sana-safinaz.png"
+  },
+  {
+    "name": "Shan Foods",
+    "category": "FMCG",
+    "logo": "assets/images/clients/shan.png",
+    "remote_logo": "https://wqgsrkoqxjvahqcvitzw.supabase.co/storage/v1/object/public/cms-assets/client-logos/shan.png"
+  },
+  {
+    "name": "Sir Syed University (SSUET)",
+    "category": "Education",
+    "logo": "assets/images/clients/ssuet.png",
+    "remote_logo": "https://wqgsrkoqxjvahqcvitzw.supabase.co/storage/v1/object/public/cms-assets/client-logos/ssuet.png"
+  },
+  {
+    "name": "Stylo",
+    "category": "Fashion",
+    "logo": "assets/images/clients/stylo.png",
+    "remote_logo": "https://wqgsrkoqxjvahqcvitzw.supabase.co/storage/v1/object/public/cms-assets/client-logos/stylo.png"
+  },
+  {
+    "name": "TCS",
+    "category": "Logistics",
+    "logo": "assets/images/clients/tcs.png",
+    "remote_logo": "https://wqgsrkoqxjvahqcvitzw.supabase.co/storage/v1/object/public/cms-assets/client-logos/tcs.png"
+  },
+  {
+    "name": "UBL",
+    "category": "Banking",
+    "logo": "assets/images/clients/ubl.png",
+    "remote_logo": "https://wqgsrkoqxjvahqcvitzw.supabase.co/storage/v1/object/public/cms-assets/client-logos/ubl.png"
+  },
+  {
+    "name": "University of Larkana",
+    "category": "Education",
+    "logo": "assets/images/clients/larkana.png",
+    "remote_logo": "https://wqgsrkoqxjvahqcvitzw.supabase.co/storage/v1/object/public/cms-assets/client-logos/larkana.png"
+  },
+  {
+    "name": "Zong 4G",
+    "category": "Telecom",
+    "logo": "assets/images/clients/zong.png",
+    "remote_logo": "https://wqgsrkoqxjvahqcvitzw.supabase.co/storage/v1/object/public/cms-assets/client-logos/zong.png"
+  }
+]

@@ -1,0 +1,89 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // Helper: checks for verified admin custom claim OR explicitly allowlisted admin email
+    function isAdmin() {
+      return request.auth != null
+        && (
+          request.auth.token.admin == true
+          || request.auth.token.email in [
+            'admin@perfectprintingsolution.com',
+            'info@perfectprintingsolution.com'
+          ]
+        );
+    }
+
+    // Public catalog & business settings (read-only for public, admin-only writes)
+    match /products/{slug} {
+      allow read: if true;
+      allow write: if isAdmin();
+    }
+
+    match /categories/{slug} {
+      allow read: if true;
+      allow write: if isAdmin();
+    }
+
+    match /faqs/{faqId} {
+      allow read: if true;
+      allow write: if isAdmin();
+    }
+
+    match /settings/{docId} {
+      allow read: if docId == 'business' || isAdmin();
+      allow write: if isAdmin();
+    }
+
+    // Blog articles: public may ONLY read published articles; drafts/approved/scheduled are admin-only
+    match /blogs/{slug} {
+      allow read: if resource.data.status == 'published' || isAdmin();
+      allow write: if isAdmin();
+    }
+
+    // Customer inquiries: handled via rate-limited server-side API (/api/inquiries) or strict validated create;
+    // reads/updates/deletes restricted to admins only.
+    match /inquiries/{inquiryId} {
+      allow read, update, delete: if isAdmin();
+      allow create: if request.resource.data.keys().hasAll(['type', 'status', 'name', 'phone', 'products'])
+        && request.resource.data.type in ['contact', 'bulk-order', 'product-lead']
+        && request.resource.data.status == 'new'
+        && request.resource.data.name is string
+        && request.resource.data.name.size() >= 2
+        && request.resource.data.name.size() <= 120
+        && request.resource.data.phone is string
+        && request.resource.data.phone.size() >= 7
+        && request.resource.data.phone.size() <= 30
+        && request.resource.data.products is list
+        && request.resource.data.products.size() >= 1
+        && request.resource.data.products.size() <= 15;
+    }
+
+    // Internal SEO Engine, locks, logs, and AI visibility collections: strictly admin-only
+    match /seo_topics/{topicId} {
+      allow read, write: if isAdmin();
+    }
+
+    match /seo_settings/{docId} {
+      allow read, write: if isAdmin();
+    }
+
+    match /seo_logs/{logId} {
+      allow read, write: if isAdmin();
+    }
+
+    match /seo_locks/{lockId} {
+      allow read, write: if isAdmin();
+    }
+
+    match /ai_visibility_checks/{checkId} {
+      allow read, write: if isAdmin();
+    }
+
+    // Deny-by-default for any other collection or document
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}
